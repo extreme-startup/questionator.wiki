@@ -1,13 +1,53 @@
 ## Install and configure
 Download and install Docker toolbox from [https://docs.docker.com/install/](https://docs.docker.com/install/)
-
-([for Windows](https://docs.docker.com/toolbox/toolbox_install_windows/))
+- ([for Windows](https://docs.docker.com/toolbox/toolbox_install_windows/)) for Win10 Pro & Ent it should be the Docker app
 ## Verify Docker is working
 ```
 $ docker ps
 CONTAINER ID        IMAGE                            COMMAND                CREATED             STATUS              PORTS                                      NAMES
 ```
 ## Download and run MySQL Docker image
+- initial step
 ```
-$ docker run -p 3306:3306 --name musql1 -e MYSQL_ROOT_PASSWORD=password -d mysql:latest
+$ docker run -p 3306:3306 --name mysql1 -e MYSQL_ROOT_PASSWORD=password -d mysql:latest
 ```
+- after intitial step, the container has been created, all you need to do to start/stop Image after a system reboot is run Docker and :
+```
+$ docker start/stop mysql1
+```
+## Verify that the container is running:
+```
+shell> docker ps
+CONTAINER ID   IMAGE                COMMAND                  CREATED             STATUS                              PORTS                NAMES
+a24888f0d6f4   mysql/mysql-server   "/entrypoint.sh my..."   14 seconds ago      Up 13 seconds (health: starting)    3306/tcp, 33060/tcp  mysql1
+```
+## Connecting to MySQL Server from within the Container
+(password - password)
+```
+docker exec -it mysql1 mysql -uroot -p 
+```
+## Show DBs list and Create a new one
+```
+mysql> SHOW DATABASES;
++--------------------+
+| Database           |
++--------------------+
+| information_schema |
+| mysql              |
+| performance_schema |
+| sys                |
++--------------------+
+4 rows in set (0.01 sec)
+
+mysql> CREATE DATABASE questinator;
+```
+
+## Connection settings to the local MySQL instance
+- Hostname: localhost 
+(if you use docker-machine, get the hostname with ```docker-machine ip default```) 
+- Port: 3306
+- Database: questinator  
+- Username: root  
+- Password: password
+
+## Create the MAIN schema
