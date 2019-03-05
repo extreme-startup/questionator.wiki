@@ -7,7 +7,7 @@ Download and install Docker toolbox from [https://docs.docker.com/install/](http
 $ docker ps
 CONTAINER ID        IMAGE                            COMMAND                CREATED             STATUS              PORTS                                      NAMES
 ```
-## Download MySQL Docker image
+## Download and run MySQL Docker image
 ```
-$ docker pull mysql/mysql-server
+$ docker run -p 3306:3306 --name musql1 -e MYSQL_ROOT_PASSWORD=password -d mysql:latest
 ```
