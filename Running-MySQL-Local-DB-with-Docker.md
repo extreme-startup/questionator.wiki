@@ -9,7 +9,7 @@ CONTAINER ID        IMAGE                            COMMAND                CREA
 ## Download and run MySQL Docker image
 - initial step
 ```
-$ docker run -p 3306:3306 --name mysql1 -e MYSQL_ROOT_PASSWORD=password -d mysql:latest
+$ docker run -p 3306:3306 --name mysql1 -e MYSQL_ROOT_PASSWORD=password -d mysql:latest --default-authentication-plugin=mysql_native_password
 ```
 - after intitial step, the container has been created, all you need to do to start/stop Image after a system reboot is run Docker and :
 ```
@@ -39,15 +39,31 @@ mysql> SHOW DATABASES;
 +--------------------+
 4 rows in set (0.01 sec)
 
-mysql> CREATE DATABASE questinator;
+mysql> CREATE DATABASE questionator;
 ```
 
 ## Connection settings to the local MySQL instance
 - Hostname: localhost 
 (if you use docker-machine, get the hostname with ```docker-machine ip default```) 
 - Port: 3306
-- Database: questinator  
+- Database: questionator  
 - Username: root  
 - Password: password
 
-## Create the MAIN schema
+(Checking settings in **./server/ormconfig.json** // config file for TypeORM)
+
+## Create the main schemas (run migrations)
+```
+npm run typeorm migration:run
+```
+
+## (Optional - TypeORM CLI commands)
+- Add new migration
+```
+npm run typeorm migration:create -- -n MigrationName
+```
+- Create new Entity
+```
+npm run typeorm entity:create -- -n EntityName
+```
+see more at [https://typeorm.io/#/using-cli](https://typeorm.io/#/using-cli)
