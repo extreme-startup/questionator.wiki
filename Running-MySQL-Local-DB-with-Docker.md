@@ -54,6 +54,7 @@ mysql> CREATE DATABASE questionator;
 
 ## Create the main schemas (run migrations)
 ```
+cd server
 npm run typeorm migration:run
 ```
 
