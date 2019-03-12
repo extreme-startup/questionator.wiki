@@ -2,11 +2,5 @@ Hey there! Glad you decided to contribute to our awesome project. We appreciate 
 
 But in order to simplify the code review and increase the chances of the PR to be merged, here are the few tips that will help:
 
-- [Git strategy](#git-strategy)
+- [[Git strategy]]
 - [[Code style guide|Code style guides]]
-
-
-
-### Git Strategy
-
-> TBD: https://github.com/extreme-startup/questionator/issues/3
