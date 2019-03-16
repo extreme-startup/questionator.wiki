@@ -3,7 +3,7 @@
 * master- represent the latest development changes for the next release
 
 ## Commit Message Format
-Each commit message consists of a **type**, a **issue number** and a **subject**
+Each commit message consists of a **type**, an **issue number** and a **subject**
 ```
 <type>(<issue number>): <subject>
 ```
@@ -15,8 +15,8 @@ For example:
 >``` fix(#444): Fix navigation overlap ```
 
 
-Any line of the commit message cannot be longer 100 characters! This allows the message to be easier
-to read on GitHub as well as in various git tools.
+Any line of the commit message cannot be longer than 100 characters! This allows the message to be easier
+to read on GitHub, as well as in various git tools.
 
 ### Revert
 If the commit reverts a previous commit, it should begin with `revert: `, followed by the header of the reverted commit. In the body, it should say: `Revert commit <hash>.`, where the hash is the SHA of the commit being reverted.
@@ -53,7 +53,7 @@ After merge into `master`, feature branch should be deleted
 
 ## Pull requests
 ### Rebase over merge
-When you develop some feature on your own in the feature chose rebase over merge. It keeps the history clean and makes it more readable.
+When you develop some feature on your own in the feature choose rebase over merge. It keeps the history clean and makes it more readable.
 
 **Note:** You should do force push after local rebase
 
