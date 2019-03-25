@@ -50,7 +50,21 @@ mysql> CREATE DATABASE questionator;
 - Username: root  
 - Password: password
 
-(Checking settings in **./server/ormconfig.json** // config file for TypeORM)
+Create **.env** file in **./server** directory with config settings fot TYPEORM
+TYPEORM_CONNECTION = mysql
+TYPEORM_HOST = localhost
+TYPEORM_USERNAME = root
+TYPEORM_PASSWORD = password
+TYPEORM_DATABASE = questionator
+TYPEORM_PORT = 3306
+TYPEORM_SYNCHRONIZE = false
+TYPEORM_ENTITIES = src/entity/**/*.ts
+TYPEORM_MIGRATIONS = src/migration/**/*.ts
+TYPEORM_SUBSCRIBERS = src/subscriber/**/*.ts
+TYPEORM_ENTITIES_DIR = src/entity
+TYPEORM_MIGRATIONS_DIR = src/migration
+TYPEORM_SUBSCRIBERS_DIR = src/subscriber
+TYPEORM_MIGRATIONS_RUN = true
 
 ## Create the main schemas (run migrations)
 ```
