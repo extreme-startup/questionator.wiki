@@ -9,7 +9,7 @@ CONTAINER ID        IMAGE                            COMMAND                CREA
 ## Download and run MySQL Docker image
 - initial step
 ```
-$ docker run -p 3306:3306 --name mysql1 -e MYSQL_ROOT_PASSWORD=password -d mysql:latest --default-authentication-plugin=mysql_native_password
+$ docker run -p 3306:3306 --name mysql1 -e MYSQL_ROOT_PASSWORD=password -d mysql:latest --default-authentication-plugin=mysql_native_password --sql-mode=''
 ```
 - after intitial step, the container has been created, all you need to do to start/stop Image after a system reboot is run Docker and :
 ```
