@@ -51,6 +51,7 @@ mysql> CREATE DATABASE questionator;
 - Password: password
 
 Create **.env** file in **./server** directory with config settings fot TYPEORM
+```
 TYPEORM_CONNECTION = mysql
 TYPEORM_HOST = localhost
 TYPEORM_USERNAME = root
@@ -65,7 +66,7 @@ TYPEORM_ENTITIES_DIR = src/entity
 TYPEORM_MIGRATIONS_DIR = src/migration
 TYPEORM_SUBSCRIBERS_DIR = src/subscriber
 TYPEORM_MIGRATIONS_RUN = true
-
+```
 ## Create the main schemas (run migrations)
 ```
 cd server
