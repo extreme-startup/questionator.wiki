@@ -50,7 +50,7 @@ mysql> CREATE DATABASE questionator;
 - Username: root  
 - Password: password
 
-Create **.env** file in **./server** directory with config settings fot TYPEORM
+Create **.env** file in **./server** directory with local config settings fot TYPEORM
 ```
 TYPEORM_CONNECTION = mysql
 TYPEORM_HOST = localhost
