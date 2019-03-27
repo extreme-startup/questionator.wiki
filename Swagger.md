@@ -1,4 +1,3 @@
-# Swagger
 
 App uses Nest.js built-in swagger (see docs https://docs.nestjs.com/recipes/swagger)
 
