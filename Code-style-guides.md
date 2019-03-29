@@ -4,5 +4,7 @@ As we are using [Vue.js](https://vuejs.org/v2/style-guide/) as a main JavaScript
 
 We use an automatic code formatter called [Prettier](https://prettier.io/) and linter for catching most issues that may exist in our code for client side and tslint for server side.
 
+And finally meet our main guest in the code standards section [vue-styled-components](https://github.com/styled-components/vue-styled-components) for css please follow their standards.
 
+P.S If you see place where we can improve our standards please create pull request and let us know about your idea.
 
