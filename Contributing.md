@@ -21,3 +21,10 @@ But in order to simplify the code review and increase the chances of the PR to b
 - [README.md](https://github.com/extreme-startup/questionator/blob/master/README.md) includes all details how to build project, run tests, etc.
 - [[Git strategy]]
 - [[Code style guide|Code style guides]]
+
+### Deployment Process
+When changes was approved and merged you could check your work on:
+* https://questionator-app-dev.herokuapp.com/ - app for dev testing
+* https://questionator-app-qa.herokuapp.com/ - app for QA
+
+both applications will deploy automatically from the master branch.
